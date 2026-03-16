@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset folders (large)
+train/
+test/
+vinbigdata/
+
+# Cache files
+*.cache
+*.cache.npy
+
+# YOLO outputs
+runs/
+output.png
+
+# CSV files generated during experiments
+sample_submission.csv
+
+# Model weights
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Conda / virtual env
+env/
+venv/
+.venv/
+
+# Logs
+*.log

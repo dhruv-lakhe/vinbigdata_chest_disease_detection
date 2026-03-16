@@ -1,0 +1,8 @@
+names:
+- Lung Opacity
+- Pleural effusion
+- Pneumothorax
+- Pulmonary fibrosis
+nc: 4
+train: f:/vinbigdataxray/train.txt
+val: f:/vinbigdataxray/val.txt
